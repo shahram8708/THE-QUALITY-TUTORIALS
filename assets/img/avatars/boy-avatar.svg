@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="boyTitle boyDesc">
+  <title id="boyTitle">Boy Avatar</title>
+  <desc id="boyDesc">Illustrated boy student avatar</desc>
+  <defs>
+    <linearGradient id="bgBoy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dbeafe" />
+      <stop offset="1" stop-color="#bfdbfe" />
+    </linearGradient>
+  </defs>
+  <circle cx="48" cy="48" r="48" fill="url(#bgBoy)" />
+  <circle cx="48" cy="37" r="16" fill="#f3c9a5" />
+  <path d="M28 77c2.6-12.7 10.3-20 20-20s17.4 7.3 20 20" fill="#1d4ed8" />
+  <path d="M33 32c2-7.8 8.2-12 15-12s13.1 4.2 15 12c-5.5-2.6-8.7-4.1-15-4.1S38.5 29.4 33 32z" fill="#0f172a" />
+  <circle cx="42" cy="38" r="1.6" fill="#1f2937" />
+  <circle cx="54" cy="38" r="1.6" fill="#1f2937" />
+  <path d="M43 45c2 2 8 2 10 0" stroke="#b45309" stroke-width="1.7" fill="none" stroke-linecap="round" />
+</svg>

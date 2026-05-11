@@ -1,42 +1,119 @@
 [
   {
-    "name": "Arjun Sharma",
+    "name": "Harinandan",
     "grade": "Grade 12",
-    "exam": "IIT JEE",
-    "year": "2024",
-    "quote": "KAM CLASSES gave me the structured preparation I needed. The faculty's approach to problem solving completely changed my thinking.",
-    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80"
+    "exam": "JEE, NEET and KCET",
+    "year": "2026",
+    "quote": "KAM Classes in Whitefield is a reputed coaching institute that caters to students from school level CBSE and ICSE to competitive exams like JEE, NEET and KCET. The teachers simplify difficult concepts and ensure every student gets doubts clarified.",
+    "image": "assets/img/avatars/boy-avatar.svg",
+    "avatarIcon": "bi bi-gender-male"
   },
   {
-    "name": "Priya Nair",
+    "name": "Adeeb",
     "grade": "Grade 12",
-    "exam": "NEET",
-    "year": "2024",
-    "quote": "The small batch size meant sir could actually notice where I was going wrong. I cleared NEET in my first attempt.",
-    "image": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=300&q=80"
+    "exam": "JEE and NEET",
+    "year": "2025",
+    "quote": "Really good and a must take for students aiming to do well in studies and competitive exams. The faculty has strong knowledge and explains complex concepts in a simple way.",
+    "image": "assets/img/avatars/boy-avatar.svg",
+    "avatarIcon": "bi bi-gender-male"
   },
   {
-    "name": "Rohit Verma",
+    "name": "Ainesh Mohanthy",
     "grade": "Grade 11",
-    "exam": "IIT JEE",
-    "year": "2023",
-    "quote": "Mock tests every week and doubt clearing after class - this is what made the difference for me.",
-    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80"
+    "exam": "Competitive Exams",
+    "year": "2024",
+    "quote": "I joined KAM Classes 4 months ago and I am enjoying my preparation for competitive exams. Manish sir explains concepts very well and makes difficult topics easy to understand.",
+    "image": "assets/img/avatars/boy-avatar.svg",
+    "avatarIcon": "bi bi-gender-male"
   },
   {
-    "name": "Ananya Rao",
-    "grade": "Grade 10",
+    "name": "Ryan",
+    "grade": "Grade 12",
+    "exam": "IIT JEE",
+    "year": "2025",
+    "quote": "Very good learning environment for JEE. Classes are taken by an experienced teacher. Coaching includes board exam support, and we get ample questions for class practice and homework.",
+    "image": "assets/img/avatars/boy-avatar.svg",
+    "avatarIcon": "bi bi-gender-male"
+  },
+  {
+    "name": "Shreeansh Kumar",
+    "grade": "Grade 12",
+    "exam": "IIT JEE",
+    "year": "2026",
+    "quote": "I had a very good experience for JEE preparation. Challenging and conceptual topics, along with detailed question discussions, helped me build deep understanding and rectify mistakes.",
+    "image": "assets/img/avatars/boy-avatar.svg",
+    "avatarIcon": "bi bi-gender-male"
+  },
+  {
+    "name": "Pranav",
+    "grade": "Grade 12",
+    "exam": "School and Competitive Exams",
+    "year": "2024",
+    "quote": "KAM Classes helped me a lot in preparing for exams. I recommend KAM for school and competitive exams as it helped me overcome major academic hurdles.",
+    "image": "assets/img/avatars/boy-avatar.svg",
+    "avatarIcon": "bi bi-gender-male"
+  },
+  {
+    "name": "Rohan",
+    "grade": "Grade 12",
+    "exam": "Competitive Exams",
+    "year": "2025",
+    "quote": "I enrolled in KAM Classes for upcoming competitive exams and my experience has been positive. The faculty follows a student centric approach and Manish sir gives dedicated personal support.",
+    "image": "assets/img/avatars/boy-avatar.svg",
+    "avatarIcon": "bi bi-gender-male"
+  },
+  {
+    "name": "Umang",
+    "grade": "Grade 12",
+    "exam": "IIT JEE, NEET and State Exams",
+    "year": "2023",
+    "quote": "It is very beneficial for students preparing for IIT JEE, NEET and other state exams. Teachers are supportive and provide proper guidance to crack examinations.",
+    "image": "assets/img/avatars/boy-avatar.svg",
+    "avatarIcon": "bi bi-gender-male"
+  },
+  {
+    "name": "Dripto",
+    "grade": "Grade 7",
     "exam": "Olympiad",
     "year": "2024",
-    "quote": "Started here in Grade 9 for Olympiad prep. The foundation they built helped me in board exams too.",
-    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80"
+    "quote": "Very good tuition centre. They provide personalized care, regular exams with evaluations and targeted Olympiad preparation.",
+    "image": "assets/img/avatars/boy-avatar.svg",
+    "avatarIcon": "bi bi-gender-male"
   },
   {
-    "name": "Vikram Patil",
-    "grade": "Parent",
-    "exam": "NEET",
+    "name": "Tanisi (Parent)",
+    "grade": "Grade 10",
+    "exam": "NEET Foundation",
+    "year": "2026",
+    "quote": "I joined my daughter to KAM Classes in October and she showed clear score improvement within three months. Teachers give individual attention, regular tests and guidance. The progress made us continue her medical preparation with confidence.",
+    "image": "assets/img/avatars/girl-avatar.svg",
+    "avatarIcon": "bi bi-gender-female"
+  },
+  {
+    "name": "Aditya (Parent)",
+    "grade": "Grade 9",
+    "exam": "School and Competitive Exams",
+    "year": "2025",
+    "quote": "Great place to learn and stay motivated. Teachers explain clearly, support every student and take doubts seriously. The environment helps students stay consistent and confident for exams.",
+    "image": "assets/img/avatars/parent-avatar.svg",
+    "avatarIcon": "bi bi-people-fill"
+  },
+  {
+    "name": "Hari",
+    "grade": "Grade 11",
+    "exam": "JEE, NEET and KCET",
+    "year": "2023",
+    "quote": "KAM Classes in Whitefield is a reputed coaching institute for school and competitive exam preparation. Dedicated teachers simplify hard concepts and ensure doubts are resolved.",
+    "image": "assets/img/avatars/boy-avatar.svg",
+    "avatarIcon": "bi bi-gender-male"
+  },
+  {
+    "name": "Atharv",
+    "grade": "Grade 11",
+    "exam": "Academic and Competitive Exams",
     "year": "2024",
-    "quote": "My daughter joined KAM CLASSES after we relocated to Whitefield. The counseling session helped us understand the program clearly.",
-    "image": "https://images.unsplash.com/photo-1504593811423-6dd665756598?auto=format&fit=crop&w=300&q=80"
+    "quote": "I had an exceptional experience at KAM Classes. Teachers are knowledgeable and supportive, tests and feedback sessions track progress well, and personalized attention has improved my confidence and understanding.",
+    "image": "assets/img/avatars/boy-avatar.svg",
+    "avatarIcon": "bi bi-gender-male"
   }
 ]

@@ -10,9 +10,35 @@ export async function initTestimonialsCarousel() {
   if (!window.bootstrap?.Carousel) return;
 
   const instance = bootstrap.Carousel.getOrCreateInstance(carouselElement, {
-    interval: 4000,
-    pause: 'hover',
+    interval: 4200,
+    pause: false,
     ride: 'carousel'
   });
+
+  let lockedByUserClick = false;
+
+  const pauseCarousel = () => {
+    instance.pause();
+  };
+
+  const resumeCarousel = () => {
+    if (!lockedByUserClick) {
+      instance.cycle();
+    }
+  };
+
+  const lockAndPauseCarousel = () => {
+    lockedByUserClick = true;
+    instance.pause();
+  };
+
+  carouselElement.addEventListener('mouseenter', pauseCarousel);
+  carouselElement.addEventListener('mouseleave', resumeCarousel);
+  carouselElement.addEventListener('focusin', pauseCarousel);
+  carouselElement.addEventListener('focusout', resumeCarousel);
+  carouselElement.addEventListener('click', lockAndPauseCarousel);
+  carouselElement.addEventListener('touchstart', pauseCarousel, { passive: true });
+  carouselElement.addEventListener('touchend', resumeCarousel, { passive: true });
+
   instance.cycle();
 }

@@ -31,4 +31,35 @@
 @keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
 .section-why-choose { background: var(--color-light-bg); }
 .testimonial-carousel .carousel-item { padding: 1rem 0; }
+.testimonial-carousel {
+  position: relative;
+}
+.testimonial-carousel__control {
+  width: 44px;
+  height: 44px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(26, 35, 126, 0.92);
+  border-radius: 50%;
+  opacity: 1;
+  color: var(--color-white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.testimonial-carousel__control i {
+  font-size: 1.15rem;
+  line-height: 1;
+}
+.testimonial-carousel__control:hover,
+.testimonial-carousel__control:focus-visible {
+  background: var(--color-accent);
+  color: var(--color-white);
+}
+.testimonial-carousel .carousel-control-prev {
+  left: 0.5rem;
+}
+.testimonial-carousel .carousel-control-next {
+  right: 0.5rem;
+}
 
