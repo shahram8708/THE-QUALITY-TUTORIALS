@@ -7,7 +7,7 @@ const fallbackData = {
     { id: 'neet', title: 'NEET Preparation', icon: 'bi bi-heart-pulse-fill', targetGrades: 'Grade 11 & 12', overview: 'Focused Biology, Physics and Chemistry coaching aligned to the NEET syllabus with NCERT-first teaching, MCQ practice and timed tests.', ctaText: 'Know More', ctaLink: 'pages/courses.html#course-neet', image: 'https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=1200&q=80', alt: 'NEET biology and chemistry preparation session at KAM CLASSES' },
     { id: 'kcet', title: 'KCET Preparation', icon: 'bi bi-geo-alt-fill', targetGrades: 'Grade 11 & 12', overview: 'Karnataka CET coaching with state board alignment, past paper practice, rank strategy sessions and support for board exam preparation.', ctaText: 'Know More', ctaLink: 'pages/courses.html#course-kcet', image: 'https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=1200&q=80', alt: 'KCET preparation class at KAM CLASSES Whitefield' },
     { id: 'olympiad', title: 'Olympiad Foundation', icon: 'bi bi-award-fill', targetGrades: 'Grade 7 to 10', overview: 'Early competitive exposure through IMO, NSO, NTSE and science olympiad practice that builds logical reasoning and analytical thinking.', ctaText: 'Know More', ctaLink: 'pages/courses.html#course-olympiad', image: 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80', alt: 'Olympiad foundation learning environment at KAM CLASSES' },
-    { id: 'board', title: 'Board Exam Excellence', icon: 'bi bi-journal-check', targetGrades: 'Grade 9 to 12', overview: 'Structured board exam coaching for CBSE and Karnataka State Board students who want strong marks without losing competitive exam readiness.', ctaText: 'Know More', ctaLink: 'pages/courses.html#course-board', image: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80', alt: 'Board exam excellence coaching at KAM CLASSES Whitefield' }
+    { id: 'board', title: 'Board Exam Excellence', icon: 'bi bi-journal-check', targetGrades: 'Grade 9 to 12', overview: 'Structured board exam coaching for CBSE, ICSE, IGCSE and State Board students who want strong marks while staying competitive exam ready.', ctaText: 'Know More', ctaLink: 'pages/courses.html#course-board', image: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80', alt: 'Board exam excellence coaching at KAM CLASSES Whitefield' }
   ],
   testimonials: [
     { name: 'Arjun Sharma', grade: 'Grade 12', exam: 'IIT JEE', year: '2024', quote: 'KAM CLASSES gave me the structured preparation I needed. The faculty\'s approach to problem solving completely changed my thinking.', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80' },
@@ -22,9 +22,9 @@ const fallbackData = {
     { id: 'general-3', category: 'general', question: 'What are the batch timings?', answer: 'Our regular batch timings are Morning 7:00 to 9:00 AM and Evening 5:00 to 8:00 PM, with schedules adjusted for specific programs when needed.' },
     { id: 'general-4', category: 'general', question: 'How do I book a free counseling session?', answer: 'You can call us, send a WhatsApp message or submit the contact form to book a free counseling session with our team.' },
     { id: 'general-5', category: 'general', question: 'Is study material provided?', answer: 'Yes. Every enrolled student receives in-house study material, practice sheets and test papers tailored to the program.' },
-    { id: 'general-6', category: 'general', question: 'What is the batch size?', answer: 'Our batches are intentionally small, with a maximum of 20 students so that faculty can provide focused attention.' },
-    { id: 'general-7', category: 'general', question: 'Do you teach KCET separately?', answer: 'Yes. We run dedicated KCET batches with syllabus alignment for Karnataka students who need focused CET preparation.' },
-    { id: 'general-8', category: 'general', question: 'Are there any Olympiad preparation programs?', answer: 'Yes. Olympiad preparation is available for Grades 7 to 10 and covers the analytical foundation needed for future competitive exams.' },
+    { id: 'general-6', category: 'general', question: 'What is the batch size?', answer: 'Our batches are intentionally small, with a maximum of 10 students so that faculty can provide focused attention.' },
+    { id: 'general-7', category: 'general', question: 'Which boards do you teach?', answer: 'We teach CBSE, ICSE, IGCSE and State Board students with board specific support built into the program.' },
+    { id: 'general-8', category: 'general', question: 'Do you offer free demo classes?', answer: 'Yes. Families can book a free demo class to understand our teaching style before enrolling.' },
     { id: 'course-1', category: 'courses', question: 'How long is the IIT JEE program?', answer: 'Our IIT JEE program is structured as a two-year integrated course for Grade 11 and 12 students, with weekly tests and revision cycles built into the schedule.' },
     { id: 'course-2', category: 'courses', question: 'What is the fee structure?', answer: 'Fee structure depends on the program and batch format. Please contact us for current admission details and counseling guidance.' },
     { id: 'course-3', category: 'courses', question: 'Are crash courses available?', answer: 'Yes. We offer crash courses for IIT JEE and NEET during revision periods to help students strengthen key topics efficiently.' },
@@ -47,7 +47,7 @@ const fallbackData = {
     { src: 'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80', alt: 'Annual results celebration at KAM CLASSES Whitefield', category: 'event', caption: 'Annual results celebration' }
   ],
   stats: [
-    { label: 'Years Experience', value: 10, suffix: '+' },
+    { label: 'Years in Business', value: 5, suffix: '+' },
     { label: 'Batches Completed', value: 50, suffix: '+' },
     { label: 'Subjects Covered', value: 5, suffix: '+' },
     { label: 'Students Guided', value: 500, suffix: '+' }

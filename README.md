@@ -1,6 +1,6 @@
 # 🎓 KAM CLASSES
 
-> **Shaping Tomorrow's IITians & Doctors** — a fully static, component-driven coaching institute website built for KAM CLASSES, Whitefield, Bengaluru.
+> **Shaping Confident Learners for Strong Results** — a fully static, component-driven coaching institute website built for KAM CLASSES, Whitefield, Bengaluru.
 
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Fkamclasses.vercel.app&label=Live%20Site&style=flat-square)](https://kamclasses.vercel.app)
 [![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=flat-square&logo=vercel)](https://kamclasses.vercel.app)
@@ -38,7 +38,7 @@
 
 ## About the Project
 
-KAM CLASSES has been quietly doing its best work in Whitefield, Bengaluru since 2018 — small batches, experienced faculty, and a philosophy that puts concept clarity before cramming. This website is the digital front door for that institute: a place where families discover programs, browse the gallery, read real student testimonials, and make an inquiry without friction.
+KAM CLASSES has been quietly doing its best work in Whitefield, Bengaluru for 5 years, with maximum 10 student batches, experienced faculty, and a philosophy that puts concept clarity before cramming. This website is the digital front door for that institute: a place where families discover programs, browse the gallery, read real student testimonials, and make an inquiry without friction.
 
 The site has no backend, no database, no build pipeline, and no Node.js required. Every piece of content lives in clean JSON files, every shared UI block is a reusable HTML fragment, and the entire JavaScript layer is written as native ES modules that wire everything together at runtime. It is lean by design, fast by default, and deployable anywhere that can serve static files.
 
@@ -50,7 +50,7 @@ The target audience is parents and students in Bengaluru's eastern corridor who 
 
 - **JSON-driven content rendering** — courses, FAQs, gallery items, testimonials, and stats all load from flat JSON files, making content updates possible without touching a single line of HTML.
 - **Runtime component injection** — the navbar, footer, announcement banner, and CTA strip are loaded as separate HTML fragments at page load, with inline fallbacks if the network fetch fails.
-- **Animated stats counter** — the achievement numbers (10+ years, 500+ students) count up from zero when they scroll into view, powered by `IntersectionObserver` and a cubic-ease animation loop.
+- **Animated stats counter** — the achievement numbers (5+ years, 500+ students) count up from zero when they scroll into view, powered by `IntersectionObserver` and a cubic-ease animation loop.
 - **Filterable gallery with lightbox** — visitors can filter images by Classrooms, Study Areas, or Events, click any photo to open a full-screen lightbox, and navigate with arrow keys or on-screen buttons.
 - **WhatsApp-first inquiry flow** — the contact form validates all fields client-side (including a honeypot for bots), then constructs a pre-filled WhatsApp message and redirects the user directly to `wa.me`, so every inquiry lands in the institute's WhatsApp inbox immediately.
 - **Sticky course sub-navigation** — the Courses page has a pill-style navigation bar that sticks below the navbar as users scroll through each program section.
@@ -444,7 +444,7 @@ Edit `components/announcement-banner.html` to update the top-of-page admissions 
 
 ```html
 <span class="announcement-banner__text">
-  Admissions Open 2026-27 | IIT JEE · NEET · KCET · Olympiad · Board Exams | Call: 9999999999
+  5 Years in Business | IIT JEE · NEET · KCET · Olympiad · Board Exams | CBSE · ICSE · IGCSE · State Board | Free Demo Classes Available | Call: 9999999999
 </span>
 ```
 
