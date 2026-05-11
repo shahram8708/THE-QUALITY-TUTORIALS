@@ -607,4 +607,4 @@ This project is built on top of excellent open-source and freely available tools
 
 **KAM CLASSES**
 🌐 [kamclasses.vercel.app](https://kamclasses.vercel.app)
-🕐 Monday to Saturday, 7:00 AM to 8:00 PM
+🕐 Tuesday to Sunday, 9:00 AM to 8:00 PM | Monday Closed
