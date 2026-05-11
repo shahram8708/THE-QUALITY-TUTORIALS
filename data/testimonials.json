@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Arjun Sharma",
+    "grade": "Grade 12",
+    "exam": "IIT JEE",
+    "year": "2024",
+    "quote": "KAM CLASSES gave me the structured preparation I needed. The faculty's approach to problem solving completely changed my thinking.",
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80"
+  },
+  {
+    "name": "Priya Nair",
+    "grade": "Grade 12",
+    "exam": "NEET",
+    "year": "2024",
+    "quote": "The small batch size meant sir could actually notice where I was going wrong. I cleared NEET in my first attempt.",
+    "image": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=300&q=80"
+  },
+  {
+    "name": "Rohit Verma",
+    "grade": "Grade 11",
+    "exam": "IIT JEE",
+    "year": "2023",
+    "quote": "Mock tests every week and doubt clearing after class - this is what made the difference for me.",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80"
+  },
+  {
+    "name": "Ananya Rao",
+    "grade": "Grade 10",
+    "exam": "Olympiad",
+    "year": "2024",
+    "quote": "Started here in Grade 9 for Olympiad prep. The foundation they built helped me in board exams too.",
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80"
+  },
+  {
+    "name": "Vikram Patil",
+    "grade": "Parent",
+    "exam": "NEET",
+    "year": "2024",
+    "quote": "My daughter joined KAM CLASSES after we relocated to Whitefield. The counseling session helped us understand the program clearly.",
+    "image": "https://images.unsplash.com/photo-1504593811423-6dd665756598?auto=format&fit=crop&w=300&q=80"
+  }
+]

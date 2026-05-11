@@ -1,0 +1,14 @@
+/* assets/css/pages/contact.css */
+.contact-form-shell .form-control,
+.contact-form-shell .form-select { border-radius: var(--border-radius); }
+.contact-form-shell .form-floating > .form-control,
+.contact-form-shell .form-floating > .form-select { height: calc(3.5rem + 2px); }
+.contact-form-shell textarea.form-control { min-height: 120px; }
+.contact-form-shell .invalid-feedback { display: none; }
+.contact-form-shell .is-invalid ~ .invalid-feedback { display: block; }
+.contact-info-block a { color: var(--color-primary); font-weight: 600; }
+.contact-success,
+.contact-error { padding: 1rem 1.25rem; border-radius: var(--border-radius); }
+.contact-success { background: #e8f5e9; color: #1b5e20; }
+.contact-error { background: #ffebee; color: #b71c1c; }
+

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "iit-jee",
+    "title": "IIT JEE Preparation",
+    "icon": "bi bi-lightbulb-fill",
+    "targetGrades": "Grade 11 & 12",
+    "overview": "A two-year integrated program for Physics, Chemistry and Mathematics that strengthens conceptual clarity, speed and advanced problem-solving for JEE Main and Advanced.",
+    "ctaText": "Know More",
+    "ctaLink": "pages/courses.html#course-iit-jee",
+    "image": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=80",
+    "alt": "IIT JEE classroom training at KAM CLASSES Whitefield"
+  },
+  {
+    "id": "neet",
+    "title": "NEET Preparation",
+    "icon": "bi bi-heart-pulse-fill",
+    "targetGrades": "Grade 11 & 12",
+    "overview": "Focused Biology, Physics and Chemistry coaching aligned to the NEET syllabus with NCERT-first teaching, MCQ practice and timed tests.",
+    "ctaText": "Know More",
+    "ctaLink": "pages/courses.html#course-neet",
+    "image": "https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=1200&q=80",
+    "alt": "NEET biology and chemistry preparation session at KAM CLASSES"
+  },
+  {
+    "id": "kcet",
+    "title": "KCET Preparation",
+    "icon": "bi bi-geo-alt-fill",
+    "targetGrades": "Grade 11 & 12",
+    "overview": "Karnataka CET coaching with state board alignment, past paper practice, rank strategy sessions and support for board exam preparation.",
+    "ctaText": "Know More",
+    "ctaLink": "pages/courses.html#course-kcet",
+    "image": "https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=1200&q=80",
+    "alt": "KCET preparation class at KAM CLASSES Whitefield"
+  },
+  {
+    "id": "olympiad",
+    "title": "Olympiad Foundation",
+    "icon": "bi bi-award-fill",
+    "targetGrades": "Grade 7 to 10",
+    "overview": "Early competitive exposure through IMO, NSO, NTSE and science olympiad practice that builds logical reasoning and analytical thinking.",
+    "ctaText": "Know More",
+    "ctaLink": "pages/courses.html#course-olympiad",
+    "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
+    "alt": "Olympiad foundation learning environment at KAM CLASSES"
+  },
+  {
+    "id": "board",
+    "title": "Board Exam Excellence",
+    "icon": "bi bi-journal-check",
+    "targetGrades": "Grade 9 to 12",
+    "overview": "Structured board exam coaching for CBSE and Karnataka State Board students who want strong marks without losing competitive exam readiness.",
+    "ctaText": "Know More",
+    "ctaLink": "pages/courses.html#course-board",
+    "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+    "alt": "Board exam excellence coaching at KAM CLASSES Whitefield"
+  }
+]

@@ -1,0 +1,79 @@
+<!-- pages/gallery.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus & Classroom Gallery | KAM CLASSES Whitefield Bengaluru | KAM CLASSES - Whitefield, Bengaluru</title>
+  <meta name="description" content="Browse the KAM CLASSES Whitefield Bengaluru gallery featuring classrooms, study areas and events from our coaching institute.">
+  <meta name="keywords" content="gallery, classrooms, study areas, events, KAM CLASSES, Whitefield Bengaluru, campus photos">
+  <link rel="canonical" href="https://kamclasses.vercel.app/pages/gallery.html">
+  <meta property="og:title" content="Campus & Classroom Gallery | KAM CLASSES Whitefield Bengaluru">
+  <meta property="og:description" content="Browse the KAM CLASSES Whitefield Bengaluru gallery featuring classrooms, study areas and events from our coaching institute.">
+  <meta property="og:image" content="../assets/img/logo.jpeg">
+  <meta property="og:url" content="https://kamclasses.vercel.app/pages/gallery.html">
+  <meta property="og:type" content="website">
+  <meta name="robots" content="index, follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="icon" type="image/jpeg" href="../assets/img/logo.jpeg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/animations.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+  <link rel="stylesheet" href="../assets/css/pages/gallery.css">
+</head>
+<body data-page="gallery">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div data-component="announcement-banner"></div>
+  <div data-component="navbar"></div>
+  <main id="main-content">
+    <section data-component="page-hero-banner" data-title="Our Campus & Classrooms" data-breadcrumb="Home &gt; Gallery"></section>
+
+    <section class="section-padding pt-4 pb-0">
+      <div class="container text-center">
+        <div class="btn-group gallery-filter-group" role="group" aria-label="Gallery filters">
+          <button type="button" class="btn btn-outline-primary active" data-filter="all">All</button>
+          <button type="button" class="btn btn-outline-primary" data-filter="classroom">Classrooms</button>
+          <button type="button" class="btn btn-outline-primary" data-filter="study">Study Areas</button>
+          <button type="button" class="btn btn-outline-primary" data-filter="event">Events</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding pt-4">
+      <div class="container">
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <div class="modal fade" id="galleryLightbox" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content gallery-modal">
+          <div class="modal-header border-0">
+            <h2 class="modal-title fs-5">Gallery Preview</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body text-center">
+            <img id="lightbox-img" src="" alt="" class="img-fluid rounded-4">
+            <p id="lightbox-caption" class="mt-3 mb-0"></p>
+          </div>
+          <div class="modal-footer justify-content-between border-0">
+            <button type="button" class="btn btn-outline-primary" id="lightbox-prev" aria-label="Previous gallery image"><i class="bi bi-arrow-left"></i> Previous</button>
+            <button type="button" class="btn btn-primary" id="lightbox-next" aria-label="Next gallery image">Next <i class="bi bi-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div data-component="cta-strip"></div>
+  </main>
+  <div data-component="footer"></div>
+  <a href="https://wa.me/918660635160?text=Hello%2C%20I%20want%20to%20know%20about%20admissions%20at%20KAM%20CLASSES" class="whatsapp-fab" target="_blank" rel="noopener noreferrer" aria-label="Chat with KAM CLASSES on WhatsApp"><i class="bi bi-whatsapp"></i></a>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="../assets/js/main.js"></script>
+</body>
+</html>

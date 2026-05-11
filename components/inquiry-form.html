@@ -1,0 +1,45 @@
+<!-- components/inquiry-form.html -->
+<form id="inquiry-form" class="inquiry-form needs-validation" novalidate>
+  <div class="form-floating mb-3">
+    <input type="text" class="form-control" id="field-name" name="name" minlength="2" maxlength="60" required>
+    <label for="field-name">Full Name</label>
+    <div class="invalid-feedback"></div>
+  </div>
+  <div class="form-floating mb-3">
+    <input type="tel" class="form-control" id="field-phone" name="phone" pattern="[6-9][0-9]{9}" required>
+    <label for="field-phone">Mobile Number</label>
+    <div class="invalid-feedback"></div>
+  </div>
+  <div class="form-floating mb-3">
+    <select class="form-select" id="field-grade" name="grade" required>
+      <option value="">Select Grade</option>
+      <option>Grade 7</option>
+      <option>Grade 8</option>
+      <option>Grade 9</option>
+      <option>Grade 10</option>
+      <option>Grade 11</option>
+      <option>Grade 12</option>
+    </select>
+    <label for="field-grade">Grade</label>
+    <div class="invalid-feedback"></div>
+  </div>
+  <div class="form-floating mb-3">
+    <select class="form-select" id="field-course" name="course" required>
+      <option value="">Select Course</option>
+      <option value="iit-jee">IIT JEE</option>
+      <option value="neet">NEET</option>
+      <option value="kcet">KCET</option>
+      <option value="olympiad">Olympiad</option>
+      <option value="board">Board Exams</option>
+      <option value="other">Other</option>
+    </select>
+    <label for="field-course">Course Interest</label>
+    <div class="invalid-feedback"></div>
+  </div>
+  <div class="form-floating mb-3">
+    <textarea class="form-control" id="field-message" name="message" rows="4"></textarea>
+    <label for="field-message">Message</label>
+  </div>
+  <input type="text" name="website" style="display:none" tabindex="-1" autocomplete="off">
+  <button type="submit" class="btn btn-primary w-100 submit-button">Submit Inquiry</button>
+</form>

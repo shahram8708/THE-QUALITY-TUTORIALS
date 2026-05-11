@@ -1,0 +1,7 @@
+/* assets/css/pages/courses.css */
+.course-section img { min-height: 360px; object-fit: cover; }
+.course-section--alt .col-lg-6:first-child { order: 1; }
+.course-section--alt .col-lg-6:last-child { order: 2; }
+.sticky-course-nav { position: sticky; top: 84px; background: var(--color-white); padding: 0.75rem; border-radius: var(--border-radius-lg); box-shadow: var(--shadow-sm); }
+.course-highlights div span { color: var(--color-text-medium); }
+
