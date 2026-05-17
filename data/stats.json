@@ -1,6 +1,6 @@
-[
-  {"label":"Years in Business","value":5,"suffix":"+"},
-  {"label":"Batches Completed","value":50,"suffix":"+"},
-  {"label":"Subjects Covered","value":5,"suffix":"+"},
-  {"label":"Students Guided","value":500,"suffix":"+"}
+[ 
+  {"label":"Students Mentored","value":200,"suffix":"+"},
+  {"label":"Star Rating","value":48,"suffix":"/5"},
+  {"label":"Parent Reviews","value":60,"suffix":"+"},
+  {"label":"Years of Excellence","value":5,"suffix":"+"}
 ]

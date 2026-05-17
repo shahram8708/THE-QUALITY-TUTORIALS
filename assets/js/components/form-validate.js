@@ -41,7 +41,7 @@ function buildWhatsAppMessage(form) {
   const message = form.querySelector('#field-message')?.value.trim() || '';
 
   const lines = [
-    '*New Admission Inquiry - KAM CLASSES*',
+    '*New Inquiry The Quality Tutorials*',
     '',
     `*Student Name:* ${name}`,
     `*Mobile Number:* ${phone}`,
@@ -49,7 +49,7 @@ function buildWhatsAppMessage(form) {
     `*Course Interest:* ${course}`,
     `*Message:* ${message || 'N/A'}`,
     '',
-    '_Please contact me regarding admission and counseling._'
+    '_Please contact me with available batches and details._'
   ];
 
   return lines.join('\n');
@@ -102,7 +102,7 @@ export function initFormValidation() {
       submitButton.textContent = 'Redirecting to WhatsApp...';
     }
 
-    const whatsAppNumber = '918660635160';
+    const whatsAppNumber = '918689896164';
     const inquiryText = buildWhatsAppMessage(form);
     const whatsAppUrl = `https://wa.me/${whatsAppNumber}?text=${encodeURIComponent(inquiryText)}`;
     window.location.href = whatsAppUrl;

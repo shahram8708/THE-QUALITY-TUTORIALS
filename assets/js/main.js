@@ -9,8 +9,8 @@ import { initFormValidation } from './components/form-validate.js';
 
 /** Boots the current page after shared components finish loading. */
 async function bootstrapPage() {
-  if (window.kamComponentsReady) {
-    await window.kamComponentsReady;
+  if (window.siteComponentsReady) {
+    await window.siteComponentsReady;
   } else {
     await loadRegisteredComponents();
   }

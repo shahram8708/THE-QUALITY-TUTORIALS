@@ -1,57 +1,57 @@
 [
   {
-    "id": "iit-jee",
-    "title": "IIT JEE Preparation",
-    "icon": "bi bi-lightbulb-fill",
-    "targetGrades": "Grade 11 & 12",
-    "overview": "A two-year integrated program for Physics, Chemistry and Mathematics that strengthens conceptual clarity, speed and advanced problem-solving for JEE Main and Advanced.",
-    "ctaText": "Know More",
-    "ctaLink": "pages/courses.html#course-iit-jee",
+    "id": "secondary-support",
+    "title": "General Secondary Education Support",
+    "icon": "bi bi-journal-bookmark-fill",
+    "targetGrades": "Senior and Higher Secondary",
+    "overview": "Our Secondary Support Program gives Class 8, 9, and 10 students a strong academic foundation across core subjects. With focused attention in small batches, students get the individual guidance they need to build confidence and score higher in their board exams.",
+    "ctaText": "Request Details",
+    "ctaLink": "pages/courses.html#course-secondary-support",
+    "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+    "alt": "Academic planning desk and books"
+  },
+  {
+    "id": "small-group-learning",
+    "title": "Small Group Learning",
+    "icon": "bi bi-people-fill",
+    "targetGrades": "School learners",
+    "overview": "Small batch sizes mean every student gets noticed. Our group sessions encourage active participation, healthy competition, and peer learning, a proven combination for faster concept clarity and better retention.",
+    "ctaText": "Talk to Team",
+    "ctaLink": "pages/courses.html#course-small-group-learning",
+    "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80",
+    "alt": "Students in discussion session"
+  },
+  {
+    "id": "exam-readiness",
+    "title": "Exam Readiness Guidance",
+    "icon": "bi bi-clipboard2-check-fill",
+    "targetGrades": "Secondary levels",
+    "overview": "From SSC and HSC board prep to internal test series, our Exam Readiness program equips students with structured revision plans, past paper practice, and time management strategies that directly translate to higher marks.",
+    "ctaText": "Get Guidance",
+    "ctaLink": "pages/courses.html#course-exam-readiness",
     "image": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=80",
-    "alt": "IIT JEE classroom training at KAM CLASSES Whitefield"
+    "alt": "Student writing in classroom"
   },
   {
-    "id": "neet",
-    "title": "NEET Preparation",
-    "icon": "bi bi-heart-pulse-fill",
-    "targetGrades": "Grade 11 & 12",
-    "overview": "Focused Biology, Physics and Chemistry coaching aligned to the NEET syllabus with NCERT-first teaching, MCQ practice and timed tests.",
-    "ctaText": "Know More",
-    "ctaLink": "pages/courses.html#course-neet",
-    "image": "https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=1200&q=80",
-    "alt": "NEET biology and chemistry preparation session at KAM CLASSES"
+    "id": "parent-consult",
+    "title": "Parent Consultation and Enquiry",
+    "icon": "bi bi-chat-dots-fill",
+    "targetGrades": "Parents and students",
+    "overview": "We believe education is a family decision. Our parent consultation sessions help families understand the right academic path for their child with honest guidance, no pressure, and complete transparency about our approach and fee structure.",
+    "ctaText": "Contact Now",
+    "ctaLink": "pages/contact.html",
+    "image": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1200&q=80",
+    "alt": "Consultation meeting setup"
   },
   {
-    "id": "kcet",
-    "title": "KCET Preparation",
-    "icon": "bi bi-geo-alt-fill",
-    "targetGrades": "Grade 11 & 12",
-    "overview": "Karnataka CET coaching with state board alignment, past paper practice, rank strategy sessions and support for board exam preparation.",
-    "ctaText": "Know More",
-    "ctaLink": "pages/courses.html#course-kcet",
-    "image": "https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=1200&q=80",
-    "alt": "KCET preparation class at KAM CLASSES Whitefield"
-  },
-  {
-    "id": "olympiad",
-    "title": "Olympiad Foundation",
-    "icon": "bi bi-award-fill",
-    "targetGrades": "Grade 7 to 10",
-    "overview": "Early competitive exposure through IMO, NSO, NTSE and science olympiad practice that builds logical reasoning and analytical thinking.",
-    "ctaText": "Know More",
-    "ctaLink": "pages/courses.html#course-olympiad",
-    "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
-    "alt": "Olympiad foundation learning environment at KAM CLASSES"
-  },
-  {
-    "id": "board",
-    "title": "Board Exam Excellence",
-    "icon": "bi bi-journal-check",
-    "targetGrades": "Grade 9 to 12",
-    "overview": "Structured board exam coaching for CBSE, ICSE, IGCSE and State Board students who want strong marks while staying competitive exam ready.",
-    "ctaText": "Know More",
-    "ctaLink": "pages/courses.html#course-board",
-    "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
-    "alt": "Board exam excellence coaching at KAM CLASSES Whitefield"
+    "id": "access-friendly",
+    "title": "Accessibility Friendly Facility",
+    "icon": "bi bi-universal-access-circle",
+    "targetGrades": "On site visitors",
+    "overview": "Every student deserves access to quality education. Our center is equipped with wheelchair accessible entry, seating, and facilities because learning should never be limited by physical barriers.",
+    "ctaText": "Plan Visit",
+    "ctaLink": "pages/contact.html",
+    "image": "https://images.unsplash.com/photo-1472289065668-ce650ac443d2?auto=format&fit=crop&w=1200&q=80",
+    "alt": "Accessible learning environment concept"
   }
 ]

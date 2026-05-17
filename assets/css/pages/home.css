@@ -1,12 +1,34 @@
-/* assets/css/pages/home.css */
 .hero-home {
   min-height: 100vh;
   position: relative;
-  background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+  background:
+    radial-gradient(circle at 18% 16%, rgba(242, 143, 59, 0.26), transparent 42%),
+    radial-gradient(circle at 86% 80%, rgba(20, 92, 122, 0.35), transparent 45%),
+    linear-gradient(150deg, rgba(8, 38, 58, 0.96), rgba(13, 62, 85, 0.9)),
+    url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
 }
 .hero-home__content { max-width: 920px; }
-.hero-home__title { color: var(--color-white); margin-bottom: 1rem; }
-.hero-home__subtitle { font-size: var(--font-size-h3); }
+.hero-home__eyebrow {
+  display: inline-flex;
+  font-family: var(--font-heading);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  color: #d6ecf8;
+  border: 1px solid rgba(214, 236, 248, 0.3);
+  border-radius: 999px;
+  padding: 0.25rem 0.8rem;
+  margin-bottom: 1rem;
+}
+.hero-home__title {
+  color: var(--color-white);
+  margin-bottom: 1rem;
+  text-wrap: balance;
+}
+.hero-home__subtitle {
+  font-size: clamp(1.1rem, 2.5vw, 1.45rem);
+  color: rgba(236, 246, 252, 0.92);
+}
 .hero-home__scroll-indicator {
   display: inline-grid;
   place-items: center;
@@ -24,22 +46,40 @@
 }
 .about-strip__figure { overflow: hidden; border-radius: var(--border-radius-lg); box-shadow: var(--shadow-md); }
 .about-strip__image { width: 100%; height: 100%; object-fit: cover; min-height: 360px; }
-.about-strip__badge { position: absolute; left: 1rem; bottom: 1rem; background: var(--color-accent); color: var(--color-white); padding: 0.5rem 0.85rem; border-radius: 999px; font-weight: 600; }
+.about-strip__badge {
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
+  background: linear-gradient(120deg, #f28f3b, #f4a259);
+  color: var(--color-white);
+  padding: 0.5rem 0.85rem;
+  border-radius: 999px;
+  font-weight: 600;
+}
 .stats-counter { margin-top: 1rem; }
 .courses-skeleton-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; }
-.course-skeleton { height: 220px; border-radius: var(--border-radius-lg); background: linear-gradient(90deg, rgba(26,35,126,0.08), rgba(255,255,255,0.95), rgba(26,35,126,0.08)); background-size: 200% 100%; animation: shimmer 1.4s infinite; }
-@keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
-.section-why-choose { background: var(--color-light-bg); }
-.testimonial-carousel .carousel-item { padding: 1rem 0; }
-.testimonial-carousel {
-  position: relative;
+.course-skeleton {
+  height: 220px;
+  border-radius: var(--border-radius-lg);
+  background: linear-gradient(90deg, rgba(20, 92, 122, 0.08), rgba(255, 255, 255, 0.95), rgba(20, 92, 122, 0.08));
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
 }
+@keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+.section-why-choose {
+  background:
+    radial-gradient(circle at 86% 10%, rgba(242, 143, 59, 0.16), transparent 35%),
+    radial-gradient(circle at 2% 85%, rgba(20, 92, 122, 0.1), transparent 30%),
+    #f2f8fc;
+}
+.testimonial-carousel .carousel-item { padding: 1rem 0; }
+.testimonial-carousel { position: relative; }
 .testimonial-carousel__control {
   width: 44px;
   height: 44px;
   top: 50%;
   transform: translateY(-50%);
-  background: rgba(26, 35, 126, 0.92);
+  background: rgba(8, 38, 58, 0.92);
   border-radius: 50%;
   opacity: 1;
   color: var(--color-white);
@@ -47,19 +87,8 @@
   align-items: center;
   justify-content: center;
 }
-.testimonial-carousel__control i {
-  font-size: 1.15rem;
-  line-height: 1;
-}
+.testimonial-carousel__control i { font-size: 1.15rem; line-height: 1; }
 .testimonial-carousel__control:hover,
-.testimonial-carousel__control:focus-visible {
-  background: var(--color-accent);
-  color: var(--color-white);
-}
-.testimonial-carousel .carousel-control-prev {
-  left: 0.5rem;
-}
-.testimonial-carousel .carousel-control-next {
-  right: 0.5rem;
-}
-
+.testimonial-carousel__control:focus-visible { background: var(--color-accent); color: var(--color-white); }
+.testimonial-carousel .carousel-control-prev { left: 0.5rem; }
+.testimonial-carousel .carousel-control-next { right: 0.5rem; }
